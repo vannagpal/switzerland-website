@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience Swiss culture, alpine cuisine such as fondue, scenic Glacier Express rail travel, and send a travel inquiry.">
+  <meta name="theme-color" content="#D52B1E">
+  <title>Culture, Cuisine &amp; Travel — Discover Switzerland</title>
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/icons/favicon.svg" alt="" width="32" height="32" aria-hidden="true">
+        <span class="brand-text">Switzerland</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="regions.html">Regions &amp; Cantons</a></li>
+          <li><a class="nav-link" href="culture.html" aria-current="page">Culture &amp; Travel</a></li>
+          <li><a class="nav-link" href="credits.html">Credits</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="culture-title">
+      <div class="container">
+        <p class="eyebrow">Culture, Rail &amp; Gastronomy</p>
+        <h1 id="culture-title">Precision Railways, Alpine Tables &amp; Travel</h1>
+        <p class="page-lead">
+          Swiss everyday culture blends alpine craftsmanship, communal winter dining, and one of the world's most reliable public rail networks.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="rail-heading">
+      <div class="container split-layout">
+        <div class="split-text">
+          <p class="eyebrow">Scenic Transit</p>
+          <h2 id="rail-heading">Riding the Glacier Express Across the Alps</h2>
+          <p>
+            Switzerland's integrated rail system links mountain passes, lakeside towns, and international corridors on clockwork schedules. Famous panoramic routes such as the Glacier Express connect Zermatt and St. Moritz across 291 bridges and 91 tunnels.
+          </p>
+          <p>
+            Watch the short clip alongside this section to see the red Glacier Express curving through steep alpine terrain.
+          </p>
+        </div>
+
+        <figure class="video-card">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            poster="assets/images/glacier-express-poster.jpg"
+            width="854"
+            height="480"
+          >
+            <source src="assets/media/glacier-express.webm" type="video/webm">
+            Your browser does not support embedded WebM video. You can <a href="assets/media/glacier-express.webm">download the Glacier Express clip</a> directly.
+          </video>
+          <figcaption>
+            The Glacier Express passing through snowy alpine valleys. Video by Jnn (CC BY 2.1 JP).
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" aria-labelledby="cuisine-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Culinary Traditions</p>
+          <h2 id="cuisine-heading">Shared Alpine Flavors &amp; Regional Crafts</h2>
+        </div>
+
+        <div class="card-grid card-grid-two">
+          <article class="card">
+            <img
+              class="card-img"
+              src="assets/images/swiss-fondue.jpg"
+              alt="Melted golden cheese crust, known as religieuse, inside a traditional Swiss fondue pot"
+              width="1280"
+              height="960"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Cheese Fondue &amp; Raclette</h3>
+              <p>
+                Melted alpine cheeses such as Gruy&egrave;re and Vacherin Fribourgeois anchor Switzerland's winter table. Sharing a bubbling <em>caquelon</em> pot is a cherished social ritual across French- and German-speaking cantons alike.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              class="card-img"
+              src="assets/images/lake-geneva-chillon.jpg"
+              alt="Chillon Castle standing on the rocky shore of Lake Geneva at golden sunset"
+              width="1280"
+              height="853"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Lakeside Vineyards &amp; Heritage</h3>
+              <p>
+                Along the terraced slopes of Lavaux above Lake Geneva, steep stone-walled vineyards have been cultivated for centuries alongside historic monuments like Chillon Castle.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <p class="eyebrow">Visitor Desk</p>
+          <h2 id="contact-heading">Plan a Swiss Itinerary Inquiry</h2>
+          <p>
+            Have a question about rail passes, seasonal weather, or regional highlights? Send a sample inquiry below.
+          </p>
+          <p class="form-note">
+            Note: This is a static educational demonstration form; no personal data is transmitted or stored on a server.
+          </p>
+        </div>
+
+        <form class="contact-form" id="inquiry-form" action="#" method="post" novalidate>
+          <fieldset>
+            <legend>Traveler Contact Details</legend>
+
+            <div class="form-field">
+              <label for="visitor-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                id="visitor-name"
+                name="visitor_name"
+                type="text"
+                autocomplete="name"
+                required
+                aria-describedby="name-hint"
+                placeholder="e.g., Alex Meyer"
+              >
+              <small id="name-hint" class="field-hint">Required. Enter your first and last name.</small>
+            </div>
+
+            <div class="form-field">
+              <label for="visitor-email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                id="visitor-email"
+                name="visitor_email"
+                type="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-hint"
+                placeholder="alex@example.com"
+              >
+              <small id="email-hint" class="field-hint">Required. Use a valid email format such as name@domain.com.</small>
+            </div>
+
+            <div class="form-field">
+              <label for="region-interest">Primary Region of Interest</label>
+              <select id="region-interest" name="region_interest">
+                <option value="alps">Swiss Alps (Zermatt &amp; Lauterbrunnen)</option>
+                <option value="plateau">Swiss Plateau (Bern, Z&uuml;rich &amp; Lucerne)</option>
+                <option value="romandie">Lake Geneva &amp; Romandie</option>
+                <option value="rail">Scenic Rail Routes</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="visitor-message">Questions or Notes <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="visitor-message"
+                name="visitor_message"
+                rows="4"
+                required
+                aria-describedby="message-hint"
+                placeholder="Tell us which season, cities, or rail routes you are curious about..."
+              ></textarea>
+              <small id="message-hint" class="field-hint">Required. Share at least a short sentence about your trip.</small>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Inquiry</button>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html">
+          <img class="brand-mark" src="assets/icons/favicon.svg" alt="" width="28" height="28" aria-hidden="true">
+          <span class="brand-text">Switzerland</span>
+        </a>
+        <p>
+          An editorial multi-page country showcase built with semantic HTML, responsive mobile-first CSS, and Creative Commons media.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="regions.html">Regions &amp; Cantons</a></li>
+          <li><a href="culture.html">Culture &amp; Travel</a></li>
+          <li><a href="credits.html">Credits &amp; References</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-meta">
+        <h2>Licensing</h2>
+        <p>
+          Images, video, and reference texts are used under Creative Commons licenses. Full creator links and page mappings appear on the <a href="credits.html">Credits</a> page.
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Discover Switzerland Project. Educational multi-page website.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
