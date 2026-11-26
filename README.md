@@ -1,5 +1,7 @@
 # Discover Switzerland — Country Website Project
 
+**Live Site:** https://vannagpal.github.io/switzerland-website/
+
 A responsive, accessible, multi-page informational website about **Switzerland** built from scratch with semantic HTML5, mobile-first CSS3 (Grid & Flexbox), and Creative Commons licensed media.
 
 ## Pages
